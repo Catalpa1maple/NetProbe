@@ -1,11 +1,70 @@
-# Ignore executable files
+# Build directories
+build/
+cmake-build-*/
+bin/
+lib/
+obj/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled binaries
 *.exe
-*.txt
+*.out
 *.app
-*.o
-*.json
-NetProbe
-NetProbeServer
-NetProbeClient
-README.md
-*.pdf
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Testing
+Testing/
+CTestTestfile.cmake
+*.gcov
+*.gcda
+*.gcno
+coverage/
+coverage.info
+
+# Package files
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+
+# Logs
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Certificates (keep examples but ignore generated ones)
+*.pem
+*.crt
+*.key
+*.csr
+*.srl
+!certs/domain.crt
+!certs/domain.key
+!certs/rootCA.crt
+!certs/rootCA.key
+
+# Legacy build artifacts
+Net_Probe/bin/
+Net_Probe/obj/
+
+.DS_Store
