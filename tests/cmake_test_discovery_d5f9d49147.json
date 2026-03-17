@@ -1,0 +1,768 @@
+{
+  "tests": 126,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "ConfigurationManagerTest",
+      "tests": 47,
+      "testsuite": [
+        {
+          "name": "DefaultHostIsLocalhost",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 55
+        },
+        {
+          "name": "DefaultPortIs8080",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 61
+        },
+        {
+          "name": "DefaultModeIsSend",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 67
+        },
+        {
+          "name": "DefaultPacketSizeIs1024",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 73
+        },
+        {
+          "name": "MissingKeyReturnsError",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 79
+        },
+        {
+          "name": "SetDefaultOverridesBuiltIn",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 89
+        },
+        {
+          "name": "SetDefaultAddsNewKey",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 96
+        },
+        {
+          "name": "CmdlineKeyEqualsValue",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 107
+        },
+        {
+          "name": "CmdlineKeySpaceValue",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 116
+        },
+        {
+          "name": "CmdlineIntegerCoercion",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 125
+        },
+        {
+          "name": "CmdlineBooleanFlag",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 134
+        },
+        {
+          "name": "CmdlineMultipleArgs",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 143
+        },
+        {
+          "name": "LoadJsonFile",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 156
+        },
+        {
+          "name": "LoadJsonFileBooleanValue",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 166
+        },
+        {
+          "name": "LoadNonExistentFileReturnsError",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 176
+        },
+        {
+          "name": "LoadMalformedJsonReturnsError",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 182
+        },
+        {
+          "name": "CmdlineOverridesFile",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 194
+        },
+        {
+          "name": "CmdlineOverridesDefault",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 205
+        },
+        {
+          "name": "FileOverridesDefault",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 211
+        },
+        {
+          "name": "EnvVarOverridesDefault",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 222
+        },
+        {
+          "name": "EnvVarOverridesFile",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 240
+        },
+        {
+          "name": "CmdlineOverridesEnvVar",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 263
+        },
+        {
+          "name": "ValidateDefaultsPass",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 284
+        },
+        {
+          "name": "ValidateInvalidPortFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 289
+        },
+        {
+          "name": "ValidateZeroPortFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 297
+        },
+        {
+          "name": "ValidateInvalidModeFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 304
+        },
+        {
+          "name": "ValidatePacketSizeZeroFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 312
+        },
+        {
+          "name": "ValidatePacketSizeTooLargeFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 319
+        },
+        {
+          "name": "ValidateEmptyHostFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 330
+        },
+        {
+          "name": "ValidateZeroIntervalFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 339
+        },
+        {
+          "name": "ValidateNegativeIntervalFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 349
+        },
+        {
+          "name": "ValidateZeroMaxConnectionsFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 357
+        },
+        {
+          "name": "ValidateNegativeMaxConnectionsFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 366
+        },
+        {
+          "name": "ValidateZeroBufferSizeFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 373
+        },
+        {
+          "name": "ValidateInvalidLogLevelFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 382
+        },
+        {
+          "name": "ValidateAllValidLogLevelsPass",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 392
+        },
+        {
+          "name": "ValidateErrorMessageContainsFieldName",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 402
+        },
+        {
+          "name": "SetRuntimeValueLogLevelSucceeds",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 414
+        },
+        {
+          "name": "SetRuntimeValueIntervalSucceeds",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 422
+        },
+        {
+          "name": "SetRuntimeValueUnsafeKeyFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 430
+        },
+        {
+          "name": "SetRuntimeValuePortFails",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 436
+        },
+        {
+          "name": "RuntimeValueOverridesCmdline",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 441
+        },
+        {
+          "name": "CustomValidatorCalledDuringValidate",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 454
+        },
+        {
+          "name": "CustomValidatorCanFailValidation",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 466
+        },
+        {
+          "name": "CustomValidatorReceivesMergedConfig",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 481
+        },
+        {
+          "name": "HasKeyForDefaultKey",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 502
+        },
+        {
+          "name": "KeysContainsAllSources",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_configuration_manager.cpp",
+          "line": 507
+        }
+      ]
+    },
+    {
+      "name": "ThreadPoolTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "PlaceholderTest",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_thread_pool.cpp",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "name": "NetworkClientTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "PlaceholderTest",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_network_client.cpp",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "name": "NetworkServerTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "PlaceholderTest",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_network_server.cpp",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "name": "ProtocolHandlerTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "PlaceholderTest",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_protocol_handlers.cpp",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "name": "MetricsCollectorTest",
+      "tests": 22,
+      "testsuite": [
+        {
+          "name": "InitialSnapshotHasZeroSamples",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 22
+        },
+        {
+          "name": "SingleLatencySampleSetsAllStats",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 28
+        },
+        {
+          "name": "MultipleLatencySamplesComputeCorrectStats",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 39
+        },
+        {
+          "name": "LatencyPercentilesAreMonotonicallyNonDecreasing",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 50
+        },
+        {
+          "name": "P99IsHigherThanP95ForSkewedData",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 60
+        },
+        {
+          "name": "InitialThroughputIsZero",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 78
+        },
+        {
+          "name": "ThroughputAccumulatesTotals",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 86
+        },
+        {
+          "name": "ThroughputRateIsCalculatedCorrectly",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 94
+        },
+        {
+          "name": "ThroughputRateAveragesAcrossMultipleCalls",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 101
+        },
+        {
+          "name": "InitialErrorCountsAreEmpty",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 112
+        },
+        {
+          "name": "RecordErrorIncrementsCount",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 117
+        },
+        {
+          "name": "DifferentErrorTypesTrackedSeparately",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 126
+        },
+        {
+          "name": "ResetClearsAllMetrics",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 140
+        },
+        {
+          "name": "SnapshotTimestampIsRecent",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 155
+        },
+        {
+          "name": "ExportJsonCreatesFile",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 167
+        },
+        {
+          "name": "ExportCsvCreatesFile",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 188
+        },
+        {
+          "name": "ExportToInvalidPathReturnsError",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 207
+        },
+        {
+          "name": "ExportJsonContainsAllRequiredFields",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 213
+        },
+        {
+          "name": "ExportJsonValuesMatchRecordedData",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 248
+        },
+        {
+          "name": "ExportCsvContainsAllRequiredHeaders",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 280
+        },
+        {
+          "name": "ExportCsvValuesMatchRecordedData",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 313
+        },
+        {
+          "name": "ConcurrentRecordingIsThreadSafe",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_metrics_collector.cpp",
+          "line": 340
+        }
+      ]
+    },
+    {
+      "name": "LoggerLevelTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "DefaultLevelIsInfo",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 39
+        },
+        {
+          "name": "SetAndGetLevel",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 44
+        },
+        {
+          "name": "MessagesAboveMinLevelAreLogged",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 53
+        },
+        {
+          "name": "MessagesBelowMinLevelAreFiltered",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 68
+        },
+        {
+          "name": "AllSixLevelsWork",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "name": "LoggerConsoleTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "InfoGoesToStdout",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 111
+        },
+        {
+          "name": "WarnAndAboveGoToStderr",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 125
+        }
+      ]
+    },
+    {
+      "name": "LoggerFileTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "WritesToFile",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 158
+        },
+        {
+          "name": "FileContainsTimestampAndLevel",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 174
+        },
+        {
+          "name": "InvalidFilePathReturnsFalse",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 192
+        }
+      ]
+    },
+    {
+      "name": "LoggerStructuredTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "ContextAppearsInOutput",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 202
+        },
+        {
+          "name": "TimestampAppearsInOutput",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 215
+        },
+        {
+          "name": "SetContextUpdatesOutput",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 230
+        }
+      ]
+    },
+    {
+      "name": "LoggerMultiSinkTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "MessageGoesToBothConsolAndFile",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 250
+        },
+        {
+          "name": "SinkMinLevelFiltersIndependently",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 276
+        },
+        {
+          "name": "ClearSinksRemovesAll",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 308
+        }
+      ]
+    },
+    {
+      "name": "LoggerInterfaceTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "UsableViaILoggerPointer",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/unit\/test_logger.cpp",
+          "line": 328
+        }
+      ]
+    },
+    {
+      "name": "ClientPropertiesTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "PlaceholderPropertyTest",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_client_properties.cpp",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "name": "ServerPropertiesTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "PlaceholderPropertyTest",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_server_properties.cpp",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "name": "ConfigurationProperties",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "CommandLineWinsOverAllOtherSources",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 89
+        },
+        {
+          "name": "EnvVarWinsOverFileAndDefaults",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 133
+        },
+        {
+          "name": "FileConfigWinsOverDefaults",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 169
+        },
+        {
+          "name": "DefaultsUsedWhenNoOtherSourcePresent",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 213
+        },
+        {
+          "name": "PriorityChainIsStrictlyOrdered",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 263
+        }
+      ]
+    },
+    {
+      "name": "ConfigurationValidationProperties",
+      "tests": 7,
+      "testsuite": [
+        {
+          "name": "InvalidPortAlwaysFailsValidation",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 412
+        },
+        {
+          "name": "ValidPortAlwaysPassesValidation",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 443
+        },
+        {
+          "name": "InvalidPacketSizeAlwaysFailsValidation",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 465
+        },
+        {
+          "name": "InvalidModeAlwaysFailsValidation",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 493
+        },
+        {
+          "name": "InvalidLogLevelAlwaysFailsValidation",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 529
+        },
+        {
+          "name": "ValidConfigurationAlwaysPassesValidation",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 562
+        },
+        {
+          "name": "ErrorMessagesAlwaysContainFieldName",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_configuration_properties.cpp",
+          "line": 602
+        }
+      ]
+    },
+    {
+      "name": "MetricsPropertiesTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "LatencyMinLessThanOrEqualAverageLessThanOrEqualMax",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 38
+        },
+        {
+          "name": "LatencyPercentilesMonotonicallyNonDecreasing",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 63
+        },
+        {
+          "name": "LatencySampleCountMatchesRecordedCount",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 88
+        },
+        {
+          "name": "ThroughputTotalsAreExactSum",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 111
+        },
+        {
+          "name": "ErrorCountsAreExactlyTheNumberRecorded",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 138
+        }
+      ]
+    },
+    {
+      "name": "MetricsExportConsistencyTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "JsonExportContainsExactSampleCount",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 227
+        },
+        {
+          "name": "JsonAndCsvExportSameTotalBytes",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 259
+        },
+        {
+          "name": "JsonAndCsvExportSameErrorCounts",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 303
+        },
+        {
+          "name": "JsonExportContainsAllExpectedKeys",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 363
+        },
+        {
+          "name": "CsvExportHasConsistentStructure",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_metrics_properties.cpp",
+          "line": 413
+        }
+      ]
+    },
+    {
+      "name": "ErrorHandlingPropertiesTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "NetworkErrorAlwaysHasNonEmptyMessage",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_error_handling_properties.cpp",
+          "line": 32
+        },
+        {
+          "name": "ErrorCodesMeaningfulMessages",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_error_handling_properties.cpp",
+          "line": 46
+        },
+        {
+          "name": "ExpectedDoesNotCrashOnAnyErrorCode",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_error_handling_properties.cpp",
+          "line": 60
+        },
+        {
+          "name": "FromSystemErrorProducesValidError",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_error_handling_properties.cpp",
+          "line": 77
+        },
+        {
+          "name": "FromExceptionProducesValidError",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_error_handling_properties.cpp",
+          "line": 91
+        }
+      ]
+    },
+    {
+      "name": "LoggingProperties",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "MessagesBelowConfiguredLevelAreFiltered",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_logging_properties.cpp",
+          "line": 90
+        },
+        {
+          "name": "MessagesAtOrAboveConfiguredLevelAppearInOutput",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_logging_properties.cpp",
+          "line": 127
+        },
+        {
+          "name": "LogOutputAlwaysContainsTimestamp",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_logging_properties.cpp",
+          "line": 165
+        },
+        {
+          "name": "LogOutputAlwaysContainsLevelString",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_logging_properties.cpp",
+          "line": 202
+        },
+        {
+          "name": "PerSinkMinLevelFilteringWorksCorrectly",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/property\/test_logging_properties.cpp",
+          "line": 237
+        }
+      ]
+    },
+    {
+      "name": "EndToEndTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "PlaceholderIntegrationTest",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/integration\/test_end_to_end.cpp",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "name": "CrossPlatformTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "PlaceholderCrossPlatformTest",
+          "file": "\/Users\/maplewong\/Projects\/NetProbe\/tests\/integration\/test_cross_platform.cpp",
+          "line": 18
+        }
+      ]
+    }
+  ]
+}
